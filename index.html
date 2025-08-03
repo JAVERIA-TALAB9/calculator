@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <div class="calculator-container">
+        <div class="calculator">
+            <input type="text" disabled id="result" placeholder="0">
+
+            <div class="row">
+                <div onclick="handleclick(this)" class="cal-buttons cal-operation">C</div>
+                <div onclick="handleclick(this)" class="cal-buttons cal-operation">+/-</div>
+                <div onclick="handleclick(this)" class="cal-buttons cal-operation">%</div>
+                <div onclick="handleclick(this)" class="cal-buttons cal-operation">/</div>
+            </div>
+
+            <div class="row">
+                <div onclick="handleclick(this)" class="cal-buttons">7</div>
+                <div onclick="handleclick(this)" class="cal-buttons">8</div>
+                <div onclick="handleclick(this)" class="cal-buttons">9</div>
+                <div onclick="handleclick(this)" class="cal-buttons cal-operation">*</div>
+            </div>
+
+            <div class="row">
+                <div onclick="handleclick(this)" class="cal-buttons">4</div>
+                <div onclick="handleclick(this)" class="cal-buttons">5</div>
+                <div onclick="handleclick(this)" class="cal-buttons">6</div>
+                <div onclick="handleclick(this)" class="cal-buttons cal-operation">-</div>
+            </div>
+
+            <div class="row">
+                <div onclick="handleclick(this)" class="cal-buttons">1</div>
+                <div onclick="handleclick(this)" class="cal-buttons">2</div>
+                <div onclick="handleclick(this)" class="cal-buttons">3</div>
+                <div onclick="handleclick(this)" class="cal-buttons cal-operation">+</div>
+            </div>
+
+            <div class="row">
+                <div onclick="handleclick(this)" class="cal-buttons col-8">0</div>
+                <div onclick="handleclick(this)" class="cal-buttons">.</div>
+                <div onclick="handleclick(this)" class="cal-buttons cal-equal">=</div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
